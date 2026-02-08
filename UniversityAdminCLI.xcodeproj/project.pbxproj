@@ -1,0 +1,361 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		72ED7DB72F365EBA00C9EDFB /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DB62F365CB100C9EDFB /* Course.swift */; };
+		72ED7DB92F365FDE00C9EDFB /* ProgramModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DB82F365FD500C9EDFB /* ProgramModel.swift */; };
+		72ED7DBB2F36685500C9EDFB /* College.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DBA2F36684E00C9EDFB /* College.swift */; };
+		72ED7DBD2F3778BC00C9EDFB /* Admin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DBC2F3778B800C9EDFB /* Admin.swift */; };
+		72ED7DC02F38DBF100C9EDFB /* UniversityStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DBE2F377A7B00C9EDFB /* UniversityStore.swift */; };
+		72ED7DC12F38DBF700C9EDFB /* UniversityCLI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DBF2F37808D00C9EDFB /* UniversityCLI.swift */; };
+		72ED7DC22F38DC5B00C9EDFB /* Console.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DB52F364D5F00C9EDFB /* Console.swift */; };
+		72ED7DC32F38DC6100C9EDFB /* String_Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED7DB42F364CC500C9EDFB /* String_Extensions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		72ED7DA42F364A6E00C9EDFB /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		72ED7DA62F364A6E00C9EDFB /* UniversityAdminCLI */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = UniversityAdminCLI; sourceTree = BUILT_PRODUCTS_DIR; };
+		72ED7DB42F364CC500C9EDFB /* String_Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = String_Extensions.swift; sourceTree = "<group>"; };
+		72ED7DB52F364D5F00C9EDFB /* Console.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Console.swift; sourceTree = "<group>"; };
+		72ED7DB62F365CB100C9EDFB /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Course.swift; sourceTree = "<group>"; };
+		72ED7DB82F365FD500C9EDFB /* ProgramModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramModel.swift; sourceTree = "<group>"; };
+		72ED7DBA2F36684E00C9EDFB /* College.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = College.swift; sourceTree = "<group>"; };
+		72ED7DBC2F3778B800C9EDFB /* Admin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Admin.swift; sourceTree = "<group>"; };
+		72ED7DBE2F377A7B00C9EDFB /* UniversityStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversityStore.swift; sourceTree = "<group>"; };
+		72ED7DBF2F37808D00C9EDFB /* UniversityCLI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversityCLI.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		72ED7DA82F364A6E00C9EDFB /* UniversityAdminCLI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UniversityAdminCLI;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		72ED7DA32F364A6E00C9EDFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		72ED7D9D2F364A6E00C9EDFB = {
+			isa = PBXGroup;
+			children = (
+				72ED7DB32F364ADF00C9EDFB /* Utils */,
+				72ED7DB22F364AD700C9EDFB /* CLI */,
+				72ED7DB12F364ACA00C9EDFB /* Store */,
+				72ED7DB02F364AB200C9EDFB /* Models */,
+				72ED7DA82F364A6E00C9EDFB /* UniversityAdminCLI */,
+				72ED7DA72F364A6E00C9EDFB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		72ED7DA72F364A6E00C9EDFB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				72ED7DA62F364A6E00C9EDFB /* UniversityAdminCLI */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		72ED7DB02F364AB200C9EDFB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				72ED7DBC2F3778B800C9EDFB /* Admin.swift */,
+				72ED7DBA2F36684E00C9EDFB /* College.swift */,
+				72ED7DB82F365FD500C9EDFB /* ProgramModel.swift */,
+				72ED7DB62F365CB100C9EDFB /* Course.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		72ED7DB12F364ACA00C9EDFB /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				72ED7DBE2F377A7B00C9EDFB /* UniversityStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		72ED7DB22F364AD700C9EDFB /* CLI */ = {
+			isa = PBXGroup;
+			children = (
+				72ED7DBF2F37808D00C9EDFB /* UniversityCLI.swift */,
+			);
+			path = CLI;
+			sourceTree = "<group>";
+		};
+		72ED7DB32F364ADF00C9EDFB /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				72ED7DB52F364D5F00C9EDFB /* Console.swift */,
+				72ED7DB42F364CC500C9EDFB /* String_Extensions.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		72ED7DA52F364A6E00C9EDFB /* UniversityAdminCLI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 72ED7DAD2F364A6E00C9EDFB /* Build configuration list for PBXNativeTarget "UniversityAdminCLI" */;
+			buildPhases = (
+				72ED7DA22F364A6E00C9EDFB /* Sources */,
+				72ED7DA32F364A6E00C9EDFB /* Frameworks */,
+				72ED7DA42F364A6E00C9EDFB /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				72ED7DA82F364A6E00C9EDFB /* UniversityAdminCLI */,
+			);
+			name = UniversityAdminCLI;
+			packageProductDependencies = (
+			);
+			productName = UniversityAdminCLI;
+			productReference = 72ED7DA62F364A6E00C9EDFB /* UniversityAdminCLI */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		72ED7D9E2F364A6E00C9EDFB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					72ED7DA52F364A6E00C9EDFB = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 72ED7DA12F364A6E00C9EDFB /* Build configuration list for PBXProject "UniversityAdminCLI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 72ED7D9D2F364A6E00C9EDFB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 72ED7DA72F364A6E00C9EDFB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				72ED7DA52F364A6E00C9EDFB /* UniversityAdminCLI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		72ED7DA22F364A6E00C9EDFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72ED7DB72F365EBA00C9EDFB /* Course.swift in Sources */,
+				72ED7DC32F38DC6100C9EDFB /* String_Extensions.swift in Sources */,
+				72ED7DC12F38DBF700C9EDFB /* UniversityCLI.swift in Sources */,
+				72ED7DC22F38DC5B00C9EDFB /* Console.swift in Sources */,
+				72ED7DB92F365FDE00C9EDFB /* ProgramModel.swift in Sources */,
+				72ED7DBD2F3778BC00C9EDFB /* Admin.swift in Sources */,
+				72ED7DBB2F36685500C9EDFB /* College.swift in Sources */,
+				72ED7DC02F38DBF100C9EDFB /* UniversityStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		72ED7DAB2F364A6E00C9EDFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		72ED7DAC2F364A6E00C9EDFB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		72ED7DAE2F364A6E00C9EDFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		72ED7DAF2F364A6E00C9EDFB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		72ED7DA12F364A6E00C9EDFB /* Build configuration list for PBXProject "UniversityAdminCLI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72ED7DAB2F364A6E00C9EDFB /* Debug */,
+				72ED7DAC2F364A6E00C9EDFB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		72ED7DAD2F364A6E00C9EDFB /* Build configuration list for PBXNativeTarget "UniversityAdminCLI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72ED7DAE2F364A6E00C9EDFB /* Debug */,
+				72ED7DAF2F364A6E00C9EDFB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 72ED7D9E2F364A6E00C9EDFB /* Project object */;
+}
